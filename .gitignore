@@ -1,0 +1,9 @@
+node_modules
+
+.tmp
+
+config/local.js
+
+package-lock.json
+
+synopsis.md
